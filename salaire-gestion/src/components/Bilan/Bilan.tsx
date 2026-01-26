@@ -62,7 +62,7 @@ export default function Bilan() {
                   {
                     label: "Salaire (Ar)",
                     data: bilan.enseignants.map((e) => e.salaire),
-                    backgroundColor: "rgba(59, 130, 246, 0.7)",
+                    backgroundColor: "rgba(177, 228, 92, 0.7)",
                   },
                 ],
               }}
